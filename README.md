@@ -170,7 +170,7 @@ v-dectection/
 | Metric | Value |
 |--------|-------|
 | **Model Type** | Ensemble (Wav2Vec2 + Random Forest v2) |
-| **Features** | ~85 DSP features (MFCC, Formants, Jitter, Shimmer) + Deep Neural Embeddings |
+| **Features** | ~37 DSP features (MFCC, Formants, Jitter, Shimmer) + Deep Neural Embeddings |
 | **Full API Latency** | < 10 seconds |
 
 
